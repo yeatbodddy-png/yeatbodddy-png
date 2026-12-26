@@ -1,7 +1,7 @@
 ## Telman Yeraly
 **Artificial Intelligence Student & Backend Developer**
 
-I am an engineering student at **AUES** (Class of 2028, Group: **ИиаДк-25-1а**), specializing in backend architecture, Python development, and practical AI system integration. My focus lies in designing robust, modular software and embedding intelligent workflows into real-world applications.
+I am an engineering student at **AUES** (Class of 2027, Group: **ИиаДк-25-1а**), specializing in backend architecture, Python development, and practical AI system integration. My focus lies in designing robust, modular software and embedding intelligent workflows into real-world applications.
 
 ---
 
